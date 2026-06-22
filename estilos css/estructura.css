@@ -1,0 +1,754 @@
+
+/* ===== RESET Y BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #7b7e83;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(to right, rgb(3, 10, 75), rgb(39, 36, 36));
+  text-align: center;
+  padding: 20px 16px;
+  display: flex;
+}
+
+header img {
+  border-radius: 50%;
+  border: 3px;
+  margin-bottom: 10px 100px;
+  padding: 10px;
+}
+
+
+/* ===== NAV ===== */
+nav {
+  padding: 10px 0;
+  margin-bottom: 20px;
+  margin: 0 130px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 30px 40px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 55px;
+  font-size: 20px;
+  transition: background 0.2s, color 0.2s;
+  font-family: "Outfit", sans-serif;
+  gap: 40px;
+}
+
+nav ul li a:hover {
+  background-color: #ffffff;
+  color: #0d1b2a;
+  letter-spacing: 0.1em;
+  border-radius: 55px;
+}
+
+/* ===== MAIN ===== */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  padding: 90px 200px;
+  border-radius: 50px;
+}
+
+section h1 {
+  font-size: 1.6rem;
+  color: #0d1b2a;
+  border-left: 4px solid #0d1b2a;
+  padding-left: 10px;
+  margin-bottom: 12px;
+  margin:0 -98px 40px;
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  color: #334e68;
+  margin-bottom: 14px;
+  margin:0 -98px 46px;
+  padding: 0 12px;
+  font-weight: 600;
+  font-family: "Dosis", sans-serif;
+}
+
+section p {
+  color: #444;
+  margin-bottom: 14px;
+  font-family: "Dosis", sans-serif;
+  font-size: 26px;
+  
+}
+
+
+/*===NOSOTROS===*/
+.section-nosotros video {
+  display: flexbox;
+  margin-top: 14px;
+  border-radius: 8px;
+  max-width: 100%; 
+  margin: 0 -100px;
+  margin-left: 34px;
+}
+
+.section-nosotros p{
+  margin-left: -107px;
+  line-height: 1.9;
+  font-size: 1rem;
+  font-size: 23px;
+  margin-top: 0 45px;
+}
+
+/* ===== ARTICULOS DE PRODUCTOS Y SECCION PRODUCTOS===== */
+article {
+  border: 1px solid #dde8f0;
+  border-radius: 8px;
+  padding: 56px;
+  margin: 0 -80px;
+  margin-bottom: 67px;
+  background-color: #ffffff;
+  font-family: "Outfit", sans-serif;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.9);
+}
+
+
+article h2 {
+  font-size: 1rem;
+  color: #0d1b2a;
+  margin-bottom: 8px;
+  margin-top: 53px;
+  margin-left: -24px;
+}
+
+
+article img {
+  max-width: 200px;
+  border-radius: 6px;
+  display: block;
+  margin-bottom: 10px;
+  margin-top: 60px;
+  margin-left: 45px;
+}
+
+
+article p {
+  font-size: 0.9rem;
+  color: #555;
+  font-family: "Outfit", sans-serif;
+  margin-top: 70px;
+}
+
+
+article strong {
+  display: block;
+  margin-top: 8px;
+  color: #0d1b2a;
+  font-size: 1rem;
+  margin-top: 70px;
+}
+
+
+/* ===== TABLA ===== */
+ 
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 0.88rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  border-radius: 2px;
+  width: 130vh;
+  margin: 0 -125px;
+}
+
+
+th {
+  background-color: #0d1b2a;
+  color: #fff;
+  padding: 10px 12px;
+  text-align: left;
+  font-family: "Outfit", sans-serif;
+}
+
+
+td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #e0eaf2;
+  color: #333;
+  font-family: "Outfit", sans-serif;
+}
+
+tr:nth-child(even) td {
+  background-color: #f0f7fc;
+}
+
+
+tr:hover td {
+  background-color: #e0f0fa;
+}
+
+/* ===== BENEFICIOS ===== */
+section ul {
+  list-style: none;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-right: 45px;
+}
+
+section ul li {
+  background-color: #c5ced4;
+  border-left: 4px solid #0d1b2a;
+  padding: 12px 14px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #2c4a62;
+  font-family: "Outfit", sans-serif;
+  margin: 0 45px 0 -80px;
+  margin-bottom: 0 -45px;
+   max-width: 83%;
+}
+
+.section-beneficios img{
+  margin: 0 305px;
+  margin-right: 53px;
+  margin-top: -406px;
+  margin-bottom: 40px;
+  padding: 0 23px;
+}
+
+/* ===== IFRAME (MAPA) ===== */
+iframe {
+  display: block;
+  border-radius: 8px;
+  margin-top: 12px;
+  max-width: 100%;
+  margin: 0 126px;
+}
+
+/* ===== FORMULARIO ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  top: 700px;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334e68;
+  margin: 210px;
+  margin-left: -30px;
+}
+
+input,
+textarea {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 10px;
+  margin: 0 -50px;
+  width: 500px;
+  border: 1px solid #c8dae8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: border 0.2s;
+  background-color: #f8fbfd;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #00c2ff;
+  background-color: #fff;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button[type="submit"] {
+  background-color: #0d1b2a;
+  color: #fff;
+  border: none;
+  padding: 11px 24px;
+  margin: 0 400px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.2s;
+  margin-top: 20px;
+  margin-left: 150px;
+}
+
+button[type="submit"]:hover {
+  background-color: #009ed4;
+}
+
+.section-formulario img{
+  position: relative;
+  left: 478px;
+  top: -180px;
+  margin-top: -200px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: linear-gradient(to right, rgb(3, 10, 75), rgb(39, 36, 36));
+  padding: 30px 60px 20px;
+  margin-top: 40px;
+  font-size: 0.88rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.redes-sociales {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.redes-sociales a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Outfit", sans-serif;
+}
+
+.redes-sociales i { font-size: 1.5rem; }
+
+.redes-sociales a:hover { color: #00c2ff; }
+
+.horarios { color: #ffffff; }
+
+.horarios h3 {
+  color: #a0aec0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.horario-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.horario-item i { color: #a0aec0; }
+
+.copyright {
+  width: 100%;          
+  color: #718096;
+  font-size: 0.8rem;
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+/*===RESSPONSIVE/*
+
+/* ── Pantallas grandes (1200px o más) ── */
+@media (max-width: 1200px) {
+
+  main {
+    max-width: 95%;
+  }
+
+  section {
+    padding: 60px 80px;
+  }
+
+  table {
+    width: 100%;
+    margin: 0;
+  }
+
+  .section-beneficios img {
+    margin: 0 auto;
+    display: block;
+  }
+
+  iframe {
+    margin: 10px auto;
+    width: 100%;
+  }
+}
+
+/* ── Laptop pequeño (1024px o menos) ── */
+@media (max-width: 1024px) {
+
+  section {
+    padding: 50px 60px;
+  }
+
+  section h1 {
+    margin: 0 0 20px;
+  }
+
+  section h2 {
+    margin: 0 0 20px;
+    font-size: 1.8rem;
+  }
+
+  article {
+    padding: 30px;
+    margin: 0 0 30px;
+  }
+
+  article img {
+    margin: 10px auto;
+  }
+
+  article p,
+  article strong {
+    margin-top: 20px;
+  }
+
+  table {
+    width: 100%;
+    margin: 0;
+  }
+
+  section ul li {
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .section-beneficios img {
+    margin: 20px auto;
+    display: block;
+  }
+
+  iframe {
+    margin: 10px auto;
+    width: 100%;
+  }
+
+  label {
+    margin: 8px 0;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    margin: 0;
+  }
+
+  button[type="submit"] {
+    margin: 20px 0 0;
+  }
+
+  .section-formulario img {
+    position: static;
+    display: block;
+    margin: 20px auto;
+  }
+}
+
+/* ── Tablet (768px o menos) ── */
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+  }
+
+  nav {
+    margin: 0;
+  }
+
+  nav ul {
+    padding: 10px;
+    gap: 4px;
+  }
+
+  nav ul li a {
+    font-size: 15px;
+    padding: 6px 12px;
+  }
+
+  main {
+    padding: 0 10px;
+    gap: 20px;
+  }
+
+  section {
+    padding: 30px 20px;
+  }
+
+  section h1 {
+    margin: 0 0 16px;
+    font-size: 1.3rem;
+  }
+
+  section h2 {
+    margin: 0 0 16px;
+    font-size: 1.5rem;
+  }
+
+  section p {
+    font-size: 1rem;
+  }
+
+  div {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* Nosotros */
+  .section-nosotros video {
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .section-nosotros p {
+    margin-left: 0;
+    font-size: 1rem;
+  }
+
+  /* Productos */
+  article {
+    padding: 20px;
+    margin: 0 0 20px;
+  }
+
+  article img {
+    margin: 0 auto 10px;
+  }
+
+  article h2 {
+    margin: 10px 0;
+  }
+
+  article p,
+  article strong {
+    margin-top: 10px;
+  }
+
+  /* Tabla */
+  table {
+    width: 100%;
+    margin: 0;
+    font-size: 0.8rem;
+    overflow-x: auto;
+    display: block;
+  }
+
+  /* Beneficios */
+  section ul li {
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .section-beneficios img {
+    margin: 20px auto;
+    display: block;
+    max-width: 180px;
+  }
+
+  /* Mapa */
+  iframe {
+    margin: 10px auto;
+    width: 100%;
+    height: 250px;
+  }
+
+  /* Formulario */
+  label {
+    margin: 8px 0;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    margin: 0;
+  }
+
+  button[type="submit"] {
+    margin: 20px 0 0;
+    width: 100%;
+  }
+
+  .section-formulario img {
+    display: none;
+  }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .redes-sociales {
+    justify-content: center;
+  }
+}
+
+/* ── Móvil grande (480px o menos) ── */
+@media (max-width: 480px) {
+
+  section h1 {
+    font-size: 1.1rem;
+  }
+
+  section h2 {
+    font-size: 1.3rem;
+  }
+
+  section p {
+    font-size: 0.95rem;
+  }
+
+  nav ul li a {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+
+  article {
+    padding: 14px;
+  }
+
+  article img {
+    max-width: 160px;
+  }
+
+  table {
+    font-size: 0.75rem;
+  }
+
+  iframe {
+    height: 220px;
+  }
+
+  button[type="submit"] {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+/* ── Móvil pequeño (375px o menos) ── */
+@media (max-width: 375px) {
+
+  section {
+    padding: 20px 12px;
+  }
+
+  section h1 {
+    font-size: 1rem;
+  }
+
+  section h2 {
+    font-size: 1.1rem;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  article {
+    padding: 10px;
+  }
+
+  article img {
+    max-width: 130px;
+  }
+
+  table {
+    font-size: 0.7rem;
+  }
+
+  iframe {
+    height: 180px;
+  }
+}
+
+/* ── Móvil muy pequeño (320px o menos) ── */
+@media (max-width: 320px) {
+
+  section {
+    padding: 16px 8px;
+  }
+
+  section h2 {
+    font-size: 1rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li a {
+    font-size: 11px;
+  }
+
+  article img {
+    max-width: 110px;
+  }
+
+  table {
+    font-size: 0.65rem;
+  }
+
+  iframe {
+    height: 160px;
+  }
+
+  button[type="submit"] {
+    font-size: 0.85rem;
+  }
+}

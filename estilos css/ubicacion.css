@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #7b7e83;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(to right, rgb(3, 10, 75), rgb(39, 36, 36));
+  text-align: center;
+  padding: 20px 16px;
+  display: flex;
+}
+
+header img {
+  border-radius: 50%;
+  border: 3px;
+  margin-bottom: 10px 100px;
+  padding: 10px;
+}
+
+
+/* ===== NAV ===== */
+nav {
+  padding: 10px 0;
+  margin-bottom: 20px;
+  margin: 0 130px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 30px 40px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 55px;
+  font-size: 20px;
+  transition: background 0.2s, color 0.2s;
+  font-family: "Outfit", sans-serif;
+  gap: 40px;
+}
+
+nav ul li a:hover {
+  background-color: #ffffff;
+  color: #0d1b2a;
+  letter-spacing: 0.1em;
+  border-radius: 55px;
+}
+
+/* ===== MAIN ===== */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  padding: 90px 200px;
+  border-radius: 50px;
+}
+
+section h1 {
+  font-size: 1.6rem;
+  color: #0d1b2a;
+  border-left: 4px solid #0d1b2a;
+  padding-left: 10px;
+  margin-bottom: 12px;
+  margin:0 -98px 40px;
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  color: #334e68;
+  margin-bottom: 14px;
+  margin:0 -98px 46px;
+  padding: 0 12px;
+  font-weight: 600;
+  font-family: "Dosis", sans-serif;
+}
+
+section p {
+  color: #444;
+  margin-bottom: 14px;
+  font-family: "Dosis", sans-serif;
+  font-size: 26px;
+  
+}
+
+iframe {
+  display: block;
+  border-radius: 8px;
+  margin-top: 12px;
+  max-width: 100%;
+  margin: 0 126px;
+}
+
+footer {
+  background: linear-gradient(to right, rgb(3, 10, 75), rgb(39, 36, 36));
+  padding: 30px 60px 20px;
+  margin-top: 40px;
+  font-size: 0.88rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.redes-sociales {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.redes-sociales a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Outfit", sans-serif;
+}
+
+.redes-sociales i { font-size: 1.5rem; }
+
+.redes-sociales a:hover { color: #00c2ff; }
+
+.horarios { color: #ffffff; }
+
+.horarios h3 {
+  color: #a0aec0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.horario-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.horario-item i { color: #a0aec0; }
+
+.copyright {
+  width: 100%;          
+  color: #718096;
+  font-size: 0.8rem;
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
